@@ -30,5 +30,6 @@ public class Quiz {
             menu = input.next().charAt(0);
             input.nextLine();
         } while (menu == 'Y' || menu == 'y');
+        input.close();
     }
 }
