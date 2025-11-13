@@ -21,6 +21,16 @@ public class NestedLoop04 {
             }
             System.out.println();
         }
+
+        System.out.println("\n=== Average Temperature per City ===");
+        for (int i = 0; i < temps.length; i++) {
+            double sum = 0;
+            for (int j = 0; j < temps[i].length; j++) {
+                sum += temps[i][j];
+            }
+            double avg = sum / temps[i].length;
+            System.out.println("City " + (i + 1) + " average: " + avg);
+        }
         scanner.close();
     }
-    }
+}
